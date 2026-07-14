@@ -1,0 +1,8 @@
+.DS_Store
+.ds*
+tmp*
+reset-trackpad
+.vscode
+.so
+.swp
+~*

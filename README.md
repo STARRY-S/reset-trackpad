@@ -1,0 +1,1 @@
+# Reset MacBook Magic TrackPad

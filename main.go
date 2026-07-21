@@ -50,9 +50,9 @@ func main() {
 
 		// 核心：调用 USB 端口重置
 		if err := d.Reset(); err != nil {
-			logrus.Infof("⚠️ 重置失败 (可能需要 sudo 权限): %v", err)
+			logrus.Infof("重置失败: %v", err)
 		} else {
-			logrus.Infof("✅ 设备重置成功！它应该已经重新连接了。")
+			logrus.Infof("设备重置成功！它应该已经重新连接了。")
 		}
 	}
 }

@@ -24,3 +24,7 @@ achieving the same effect as a physical re-plug without touching the cable.
 go build -o reset-trackpad main.go
 ./reset-trackpad
 ```
+
+## License
+
+MIT
